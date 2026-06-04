@@ -1,0 +1,6 @@
+{
+  "name": "Coatlicue Búnker",
+  "description": "Cofre y ledger de evidencia forense digital (FEA, Merkle Tree y NOM-151) según protocolo Coatlicue Búnker V6.1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
